@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Airport Runway Management</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="photo"><img width="1450" height="450" src="photo.jpg"></div>
+        <div class="container">
+            
+            <h1>Airport Runway Management System</h1>
+            <p>Project by:</p>
+            <ul>
+                <li>Mohammad Faiyaz (123B1B192)</li>
+                <li>Mohammad Zeeshan Siddique (123B1B193)</li>
+                <li>Sanket More (123B1B194)</li>
+                <li>Vedant More (123B1B195)</li>
+            </ul>
+        </div>
+    </header>  
+
+    <main>
+        <section id="intro" class="container">  
+    
+            <h2>About the Project</h2>
+            <p>This project simulates airport runway management using C++. It allows handling plane takeoff, landing, and emergency landings using a simple queue system.</p>
+        </section>
+
+        <section id="controls" class="container">
+            <h2>Manage Planes</h2>
+            <form>
+                <div class="input-group">
+                    <label for="planeID">Plane ID:</label>
+                    <input type="text" id="planeID" placeholder="Enter Plane Name">
+                </div>
+                <div class="button-group">
+                    <button type="button" onclick="requestLanding()">Request Landing</button>
+                    <button type="button" onclick="requestTakeoff()">Request Takeoff</button>
+                    <button type="button" onclick="requestEmergencyLanding()">Emergency Landing</button>
+                </div>
+                <div class="button-group">
+                    <button type="button" onclick="landPlane()">Land Plane</button>
+                    <button type="button" onclick="takeoffPlane()">Takeoff Plane</button>
+                </div>
+            </form>
+        </section>
+
+        <section id="queues" class="container">
+            <h2>Queue Status</h2>
+            <div class="queue">
+                <h3>Landing Queue</h3>
+                <p id="landingQueue">No planes in the landing queue.</p>
+            </div>
+            
+            <div class="queue">
+                <h3>Takeoff Stack</h3>
+                <p id="takeoffStack">No planes in the takeoff stack.</p>
+            </div>
+            
+            <div class="queue">
+                <h3>Emergency Queue</h3>
+                <p id="emergencyQueue">No planes in the emergency queue.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 Airport Runway Management System</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
